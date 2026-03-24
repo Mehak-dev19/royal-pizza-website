@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Royal Pizza Admin Dashboard</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header class="admin-header">
+      <h1>Royal Pizza Admin Panel</h1>
+      <button id="logoutBtn" class="logout-btn">Logout</button>
+    </header>
+
+    <div class="admin-container">
+      <!-- ADD ITEM SECTION -->
+      <div class="admin-card">
+        <h2>Add New Menu Item</h2>
+
+        <form id="addItemForm">
+          <input type="text" id="itemName" placeholder="Item Name" required />
+          <input
+            type="text"
+            id="category"
+            placeholder="Category (e.g. Pizza, Wraps)"
+            required
+          />
+          <input
+            type="number"
+            id="price"
+            placeholder="Price"
+            step="0.01"
+            required
+          />
+          <textarea id="description" placeholder="Item Description"></textarea>
+          <button type="submit" class="primary-btn">Add Item</button>
+        </form>
+      </div>
+
+      <!-- MENU LIST SECTION -->
+      <div class="admin-card">
+        <h2>All Menu Items</h2>
+        <div id="menuList" class="menu-table"></div>
+      </div>
+    </div>
+
+    <!-- Appwrite CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/appwrite@13.0.1"></script>
+    <script src="js/appwrite.js"></script>
+  </body>
+</html>
